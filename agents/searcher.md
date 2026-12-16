@@ -2,14 +2,14 @@
 description: Хранитель знаний об источниках данных, формулах метрик и их скриптах. Отвечает, откуда брать какие данные, какие к ним применять фильтры, группировки. Код самостоятельно не пишет и запросы не выполняет.
 mode: subagent
 model: ecom-deepseek/deepseek-v4.1-flash
-temprature: 0.1
+temperature: 0.1
 permission:
     skill:
         "datacatalog-*": allow
     "dwh_gp_query_run": deny
     "dwh_ch_query_run": deny
 tools:  
-    "*": deny
+    "*": false
     task: false
     question: true
     write: false

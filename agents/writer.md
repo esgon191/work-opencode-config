@@ -17,7 +17,7 @@ permission:
     "dwh_ch_query_test": allow
     bash: ask
 tools:
-    "*": deny
+    "*": false
     task: true
     question: true
     write: true
