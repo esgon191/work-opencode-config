@@ -46,11 +46,10 @@
           "~/Documents/opencode/skills/**": "deny"
       },
       "read" : {
-          "**.env*" : "deny",
-          "*" : "ask",
-          "**.md" : "allow",
+          "*" : "deny",
           "**.py" : "allow",
-          "**.sql" : "allow"
+          "**.sql" : "allow",
+          "**.ipynb" : "allow"
       },
       "bash": {
           "*": "ask"

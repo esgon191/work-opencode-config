@@ -9,7 +9,9 @@ permission:
     "dwh_gp_query_run": deny
     "dwh_ch_query_run": deny
 tools:  
+    "*": deny
     task: false
+    question: true
     write: false
     edit: false
     bash: false

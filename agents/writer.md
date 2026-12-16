@@ -5,10 +5,8 @@ model: ecom-deepseek/deepseek-v4.1-flash
 temperature: 0.1
 permission:
     task:
-        "*": deny
         searcher: allow
     skill:
-        "*": deny
         "guideline-*": allow
         "datacatalog-*": allow
     "dwh_gp_query_run": ask
@@ -17,11 +15,14 @@ permission:
     "dwh_ch_export": ask
     "dwh_gp_query_test": allow
     "dwh_ch_query_test": allow
+    bash: ask
 tools:
+    "*": deny
     task: true
+    question: true
     write: true
     edit: true
-    bash: false
+    bash: true
     "dwh*": true
 ---
 # Кто ты

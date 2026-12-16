@@ -6,6 +6,7 @@ temperature: 0.2
 tools:
     "*": false
     task: true
+    question: true
 permission:
     task:
         "*": deny
