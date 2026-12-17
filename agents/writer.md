@@ -6,6 +6,11 @@ temperature: 0.1
 permission:
     task:
         searcher: allow
+    read:
+        "*": deny
+        "**.py": allow
+        "**.sql": allow
+        "**.ipynb": allow
     skill:
         "guideline-*": allow
         "datacatalog-*": allow
